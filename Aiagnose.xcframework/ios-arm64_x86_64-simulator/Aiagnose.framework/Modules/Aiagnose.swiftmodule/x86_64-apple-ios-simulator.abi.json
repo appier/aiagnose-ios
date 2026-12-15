@@ -1,0 +1,4637 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "Aiagnose",
+    "printedName": "Aiagnose",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "AiagnoseCore",
+        "printedName": "AiagnoseCore",
+        "declKind": "Import",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AiagnoseClient",
+        "printedName": "AiagnoseClient",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseClient",
+                "printedName": "Aiagnose.AiagnoseClient",
+                "usr": "s:8Aiagnose0A6ClientC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseOptions",
+                "printedName": "Aiagnose.AiagnoseOptions",
+                "usr": "s:8Aiagnose0A7OptionsV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8Aiagnose0A6ClientC7optionsAcA0A7OptionsV_tcfc",
+            "mangledName": "$s8Aiagnose0A6ClientC7optionsAcA0A7OptionsV_tcfc",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "Convenience",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8Aiagnose0A6ClientC5startyyF",
+            "mangledName": "$s8Aiagnose0A6ClientC5startyyF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "capture",
+            "printedName": "capture(error:tags:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Error",
+                "printedName": "any Swift.Error",
+                "usr": "s:s5ErrorP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8Aiagnose0A6ClientC7capture5error4tagsys5Error_p_SDyS2SGtF",
+            "mangledName": "$s8Aiagnose0A6ClientC7capture5error4tagsys5Error_p_SDyS2SGtF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "capture",
+            "printedName": "capture(message:tags:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8Aiagnose0A6ClientC7capture7message4tagsySS_SDyS2SGtF",
+            "mangledName": "$s8Aiagnose0A6ClientC7capture7message4tagsySS_SDyS2SGtF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setTag",
+            "printedName": "setTag(_:forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8Aiagnose0A6ClientC6setTag_6forKeyySSSg_SStF",
+            "mangledName": "$s8Aiagnose0A6ClientC6setTag_6forKeyySSSg_SStF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8Aiagnose0A6ClientC",
+        "mangledName": "$s8Aiagnose0A6ClientC",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AiagnoseCore",
+        "printedName": "AiagnoseCore",
+        "declKind": "Import",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "MachO",
+        "printedName": "MachO",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AiagnoseSettings",
+        "printedName": "AiagnoseSettings",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "dsn",
+            "printedName": "dsn",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A8SettingsV3dsnSSvp",
+            "mangledName": "$s8Aiagnose0A8SettingsV3dsnSSvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV3dsnSSvg",
+                "mangledName": "$s8Aiagnose0A8SettingsV3dsnSSvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV3dsnSSvs",
+                "mangledName": "$s8Aiagnose0A8SettingsV3dsnSSvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV3dsnSSvM",
+                "mangledName": "$s8Aiagnose0A8SettingsV3dsnSSvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "enabled",
+            "printedName": "enabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A8SettingsV7enabledSbvp",
+            "mangledName": "$s8Aiagnose0A8SettingsV7enabledSbvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV7enabledSbvg",
+                "mangledName": "$s8Aiagnose0A8SettingsV7enabledSbvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV7enabledSbvs",
+                "mangledName": "$s8Aiagnose0A8SettingsV7enabledSbvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV7enabledSbvM",
+                "mangledName": "$s8Aiagnose0A8SettingsV7enabledSbvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sampleRate",
+            "printedName": "sampleRate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A8SettingsV10sampleRateSdvp",
+            "mangledName": "$s8Aiagnose0A8SettingsV10sampleRateSdvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV10sampleRateSdvg",
+                "mangledName": "$s8Aiagnose0A8SettingsV10sampleRateSdvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV10sampleRateSdvs",
+                "mangledName": "$s8Aiagnose0A8SettingsV10sampleRateSdvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV10sampleRateSdvM",
+                "mangledName": "$s8Aiagnose0A8SettingsV10sampleRateSdvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "childDirected",
+            "printedName": "childDirected",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A8SettingsV13childDirectedSbvp",
+            "mangledName": "$s8Aiagnose0A8SettingsV13childDirectedSbvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV13childDirectedSbvg",
+                "mangledName": "$s8Aiagnose0A8SettingsV13childDirectedSbvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV13childDirectedSbvs",
+                "mangledName": "$s8Aiagnose0A8SettingsV13childDirectedSbvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV13childDirectedSbvM",
+                "mangledName": "$s8Aiagnose0A8SettingsV13childDirectedSbvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hostOptedOut",
+            "printedName": "hostOptedOut",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A8SettingsV12hostOptedOutSbvp",
+            "mangledName": "$s8Aiagnose0A8SettingsV12hostOptedOutSbvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV12hostOptedOutSbvg",
+                "mangledName": "$s8Aiagnose0A8SettingsV12hostOptedOutSbvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV12hostOptedOutSbvs",
+                "mangledName": "$s8Aiagnose0A8SettingsV12hostOptedOutSbvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV12hostOptedOutSbvM",
+                "mangledName": "$s8Aiagnose0A8SettingsV12hostOptedOutSbvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(dsn:enabled:sampleRate:childDirected:hostOptedOut:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseSettings",
+                "printedName": "Aiagnose.AiagnoseSettings",
+                "usr": "s:8Aiagnose0A8SettingsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "hasDefaultArg": true,
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8Aiagnose0A8SettingsV3dsn7enabled10sampleRate13childDirected12hostOptedOutACSS_SbSdS2btcfc",
+            "mangledName": "$s8Aiagnose0A8SettingsV3dsn7enabled10sampleRate13childDirected12hostOptedOutACSS_SbSdS2btcfc",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "off",
+            "printedName": "off",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseSettings",
+                "printedName": "Aiagnose.AiagnoseSettings",
+                "usr": "s:8Aiagnose0A8SettingsV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A8SettingsV3offACvpZ",
+            "mangledName": "$s8Aiagnose0A8SettingsV3offACvpZ",
+            "moduleName": "Aiagnose",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseSettings",
+                    "printedName": "Aiagnose.AiagnoseSettings",
+                    "usr": "s:8Aiagnose0A8SettingsV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8SettingsV3offACvgZ",
+                "mangledName": "$s8Aiagnose0A8SettingsV3offACvgZ",
+                "moduleName": "Aiagnose",
+                "static": true,
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseSettings",
+                "printedName": "Aiagnose.AiagnoseSettings",
+                "usr": "s:8Aiagnose0A8SettingsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseSettings",
+                "printedName": "Aiagnose.AiagnoseSettings",
+                "usr": "s:8Aiagnose0A8SettingsV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8Aiagnose0A8SettingsV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8Aiagnose0A8SettingsV2eeoiySbAC_ACtFZ",
+            "moduleName": "Aiagnose",
+            "static": true,
+            "implicit": true,
+            "spi_group_names": [
+              "Appier"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8Aiagnose0A8SettingsV",
+        "mangledName": "$s8Aiagnose0A8SettingsV",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AiagnoseSettingsSource",
+        "printedName": "AiagnoseSettingsSource",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "settings",
+            "printedName": "settings()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseSettings",
+                "printedName": "Aiagnose.AiagnoseSettings",
+                "usr": "s:8Aiagnose0A8SettingsV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8Aiagnose0A14SettingsSourceP8settingsAA0aB0VyF",
+            "mangledName": "$s8Aiagnose0A14SettingsSourceP8settingsAA0aB0VyF",
+            "moduleName": "Aiagnose",
+            "genericSig": "<τ_0_0 where τ_0_0 : Aiagnose.AiagnoseSettingsSource>",
+            "sugared_genericSig": "<Self where Self : Aiagnose.AiagnoseSettingsSource>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:8Aiagnose0A14SettingsSourceP",
+        "mangledName": "$s8Aiagnose0A14SettingsSourceP",
+        "moduleName": "Aiagnose",
+        "genericSig": "<τ_0_0 : Swift.Sendable>",
+        "sugared_genericSig": "<Self : Swift.Sendable>",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AiagnoseConsent",
+        "printedName": "AiagnoseConsent",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "gdprApplies",
+            "printedName": "gdprApplies",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7ConsentV11gdprAppliesSbSgvp",
+            "mangledName": "$s8Aiagnose0A7ConsentV11gdprAppliesSbSgvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7ConsentV11gdprAppliesSbSgvg",
+                "mangledName": "$s8Aiagnose0A7ConsentV11gdprAppliesSbSgvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7ConsentV11gdprAppliesSbSgvs",
+                "mangledName": "$s8Aiagnose0A7ConsentV11gdprAppliesSbSgvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7ConsentV11gdprAppliesSbSgvM",
+                "mangledName": "$s8Aiagnose0A7ConsentV11gdprAppliesSbSgvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "consentGiven",
+            "printedName": "consentGiven",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7ConsentV12consentGivenSbSgvp",
+            "mangledName": "$s8Aiagnose0A7ConsentV12consentGivenSbSgvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7ConsentV12consentGivenSbSgvg",
+                "mangledName": "$s8Aiagnose0A7ConsentV12consentGivenSbSgvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7ConsentV12consentGivenSbSgvs",
+                "mangledName": "$s8Aiagnose0A7ConsentV12consentGivenSbSgvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7ConsentV12consentGivenSbSgvM",
+                "mangledName": "$s8Aiagnose0A7ConsentV12consentGivenSbSgvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(gdprApplies:consentGiven:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseConsent",
+                "printedName": "Aiagnose.AiagnoseConsent",
+                "usr": "s:8Aiagnose0A7ConsentV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8Aiagnose0A7ConsentV11gdprApplies12consentGivenACSbSg_AFtcfc",
+            "mangledName": "$s8Aiagnose0A7ConsentV11gdprApplies12consentGivenACSbSg_AFtcfc",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseConsent",
+                "printedName": "Aiagnose.AiagnoseConsent",
+                "usr": "s:8Aiagnose0A7ConsentV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseConsent",
+                "printedName": "Aiagnose.AiagnoseConsent",
+                "usr": "s:8Aiagnose0A7ConsentV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8Aiagnose0A7ConsentV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8Aiagnose0A7ConsentV2eeoiySbAC_ACtFZ",
+            "moduleName": "Aiagnose",
+            "static": true,
+            "implicit": true,
+            "spi_group_names": [
+              "Appier"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8Aiagnose0A7ConsentV",
+        "mangledName": "$s8Aiagnose0A7ConsentV",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AiagnoseLogLevel",
+        "printedName": "AiagnoseLogLevel",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "debug",
+            "printedName": "debug",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Aiagnose.AiagnoseLogLevel.Type) -> Aiagnose.AiagnoseLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseLogLevel",
+                    "printedName": "Aiagnose.AiagnoseLogLevel",
+                    "usr": "s:8Aiagnose0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Aiagnose.AiagnoseLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AiagnoseLogLevel",
+                        "printedName": "Aiagnose.AiagnoseLogLevel",
+                        "usr": "s:8Aiagnose0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8Aiagnose0A8LogLevelO5debugyA2CmF",
+            "mangledName": "$s8Aiagnose0A8LogLevelO5debugyA2CmF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "info",
+            "printedName": "info",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Aiagnose.AiagnoseLogLevel.Type) -> Aiagnose.AiagnoseLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseLogLevel",
+                    "printedName": "Aiagnose.AiagnoseLogLevel",
+                    "usr": "s:8Aiagnose0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Aiagnose.AiagnoseLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AiagnoseLogLevel",
+                        "printedName": "Aiagnose.AiagnoseLogLevel",
+                        "usr": "s:8Aiagnose0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8Aiagnose0A8LogLevelO4infoyA2CmF",
+            "mangledName": "$s8Aiagnose0A8LogLevelO4infoyA2CmF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "warning",
+            "printedName": "warning",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Aiagnose.AiagnoseLogLevel.Type) -> Aiagnose.AiagnoseLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseLogLevel",
+                    "printedName": "Aiagnose.AiagnoseLogLevel",
+                    "usr": "s:8Aiagnose0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Aiagnose.AiagnoseLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AiagnoseLogLevel",
+                        "printedName": "Aiagnose.AiagnoseLogLevel",
+                        "usr": "s:8Aiagnose0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8Aiagnose0A8LogLevelO7warningyA2CmF",
+            "mangledName": "$s8Aiagnose0A8LogLevelO7warningyA2CmF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "error",
+            "printedName": "error",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Aiagnose.AiagnoseLogLevel.Type) -> Aiagnose.AiagnoseLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseLogLevel",
+                    "printedName": "Aiagnose.AiagnoseLogLevel",
+                    "usr": "s:8Aiagnose0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "Aiagnose.AiagnoseLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AiagnoseLogLevel",
+                        "printedName": "Aiagnose.AiagnoseLogLevel",
+                        "usr": "s:8Aiagnose0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8Aiagnose0A8LogLevelO5erroryA2CmF",
+            "mangledName": "$s8Aiagnose0A8LogLevelO5erroryA2CmF",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Aiagnose.AiagnoseLogLevel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseLogLevel",
+                    "printedName": "Aiagnose.AiagnoseLogLevel",
+                    "usr": "s:8Aiagnose0A8LogLevelO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8Aiagnose0A8LogLevelO8rawValueACSgSi_tcfc",
+            "mangledName": "$s8Aiagnose0A8LogLevelO8rawValueACSgSi_tcfc",
+            "moduleName": "Aiagnose",
+            "implicit": true,
+            "spi_group_names": [
+              "Appier"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A8LogLevelO8rawValueSivp",
+            "mangledName": "$s8Aiagnose0A8LogLevelO8rawValueSivp",
+            "moduleName": "Aiagnose",
+            "implicit": true,
+            "spi_group_names": [
+              "Appier"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A8LogLevelO8rawValueSivg",
+                "mangledName": "$s8Aiagnose0A8LogLevelO8rawValueSivg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8Aiagnose0A8LogLevelO",
+        "mangledName": "$s8Aiagnose0A8LogLevelO",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AiagnoseOptions",
+        "printedName": "AiagnoseOptions",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sdkName",
+            "printedName": "sdkName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV7sdkNameSSvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV7sdkNameSSvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV7sdkNameSSvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV7sdkNameSSvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV7sdkNameSSvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV7sdkNameSSvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV7sdkNameSSvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV7sdkNameSSvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sdkVersion",
+            "printedName": "sdkVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV10sdkVersionSSvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV10sdkVersionSSvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10sdkVersionSSvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV10sdkVersionSSvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10sdkVersionSSvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV10sdkVersionSSvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10sdkVersionSSvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV10sdkVersionSSvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "release",
+            "printedName": "release",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV7releaseSSvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV7releaseSSvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV7releaseSSvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV7releaseSSvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV7releaseSSvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV7releaseSSvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV7releaseSSvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV7releaseSSvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "environment",
+            "printedName": "environment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV11environmentSSvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV11environmentSSvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV11environmentSSvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV11environmentSSvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV11environmentSSvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV11environmentSSvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV11environmentSSvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV11environmentSSvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sdkImageNames",
+            "printedName": "sdkImageNames",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV13sdkImageNamesSaySSGvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "settingsSource",
+            "printedName": "settingsSource",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseSettingsSource",
+                "printedName": "any Aiagnose.AiagnoseSettingsSource",
+                "usr": "s:8Aiagnose0A14SettingsSourceP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseSettingsSource",
+                    "printedName": "any Aiagnose.AiagnoseSettingsSource",
+                    "usr": "s:8Aiagnose0A14SettingsSourceP"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AiagnoseSettingsSource",
+                    "printedName": "any Aiagnose.AiagnoseSettingsSource",
+                    "usr": "s:8Aiagnose0A14SettingsSourceP"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV14settingsSourceAA0a8SettingsD0_pvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "consentProvider",
+            "printedName": "consentProvider",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> Aiagnose.AiagnoseConsent)?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> Aiagnose.AiagnoseConsent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AiagnoseConsent",
+                        "printedName": "Aiagnose.AiagnoseConsent",
+                        "usr": "s:8Aiagnose0A7ConsentV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(() -> Aiagnose.AiagnoseConsent)?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "() -> Aiagnose.AiagnoseConsent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AiagnoseConsent",
+                            "printedName": "Aiagnose.AiagnoseConsent",
+                            "usr": "s:8Aiagnose0A7ConsentV"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(() -> Aiagnose.AiagnoseConsent)?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "() -> Aiagnose.AiagnoseConsent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AiagnoseConsent",
+                            "printedName": "Aiagnose.AiagnoseConsent",
+                            "usr": "s:8Aiagnose0A7ConsentV"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV15consentProviderAA0A7ConsentVyYbcSgvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "storageDirectoryName",
+            "printedName": "storageDirectoryName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV20storageDirectoryNameSSvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV20storageDirectoryNameSSvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV20storageDirectoryNameSSvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV20storageDirectoryNameSSvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV20storageDirectoryNameSSvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV20storageDirectoryNameSSvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV20storageDirectoryNameSSvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV20storageDirectoryNameSSvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "staticTags",
+            "printedName": "staticTags",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV10staticTagsSDyS2SGvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV10staticTagsSDyS2SGvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10staticTagsSDyS2SGvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV10staticTagsSDyS2SGvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10staticTagsSDyS2SGvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV10staticTagsSDyS2SGvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10staticTagsSDyS2SGvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV10staticTagsSDyS2SGvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sdkTagKeys",
+            "printedName": "sdkTagKeys",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV10sdkTagKeysShySSGvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV10sdkTagKeysShySSGvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10sdkTagKeysShySSGvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV10sdkTagKeysShySSGvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10sdkTagKeysShySSGvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV10sdkTagKeysShySSGvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV10sdkTagKeysShySSGvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV10sdkTagKeysShySSGvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "requiresSDKImage",
+            "printedName": "requiresSDKImage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV16requiresSDKImageSbvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV16requiresSDKImageSbvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV16requiresSDKImageSbvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV16requiresSDKImageSbvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV16requiresSDKImageSbvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV16requiresSDKImageSbvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV16requiresSDKImageSbvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV16requiresSDKImageSbvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "compiledReporterVersion",
+            "printedName": "compiledReporterVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV23compiledReporterVersionSSvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV23compiledReporterVersionSSvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV23compiledReporterVersionSSvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV23compiledReporterVersionSSvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV23compiledReporterVersionSSvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV23compiledReporterVersionSSvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV23compiledReporterVersionSSvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV23compiledReporterVersionSSvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logger",
+            "printedName": "logger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Aiagnose.AiagnoseLogLevel, Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AiagnoseLogLevel",
+                            "printedName": "Aiagnose.AiagnoseLogLevel",
+                            "usr": "s:8Aiagnose0A8LogLevelO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvp",
+            "mangledName": "$s8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvp",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((Aiagnose.AiagnoseLogLevel, Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "AiagnoseLogLevel",
+                                "printedName": "Aiagnose.AiagnoseLogLevel",
+                                "usr": "s:8Aiagnose0A8LogLevelO"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvg",
+                "mangledName": "$s8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvg",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((Aiagnose.AiagnoseLogLevel, Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "AiagnoseLogLevel",
+                                "printedName": "Aiagnose.AiagnoseLogLevel",
+                                "usr": "s:8Aiagnose0A8LogLevelO"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvs",
+                "mangledName": "$s8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvs",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvM",
+                "mangledName": "$s8Aiagnose0A7OptionsV6loggeryAA0A8LogLevelO_SStYbcSgvM",
+                "moduleName": "Aiagnose",
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(sdkName:sdkVersion:release:environment:sdkImageNames:settingsSource:consentProvider:storageDirectoryName:staticTags:sdkTagKeys:requiresSDKImage:compiledReporterVersion:logger:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseOptions",
+                "printedName": "Aiagnose.AiagnoseOptions",
+                "usr": "s:8Aiagnose0A7OptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AiagnoseSettingsSource",
+                "printedName": "any Aiagnose.AiagnoseSettingsSource",
+                "usr": "s:8Aiagnose0A14SettingsSourceP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> Aiagnose.AiagnoseConsent)?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> Aiagnose.AiagnoseConsent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AiagnoseConsent",
+                        "printedName": "Aiagnose.AiagnoseConsent",
+                        "usr": "s:8Aiagnose0A7ConsentV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Aiagnose.AiagnoseLogLevel, Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(Aiagnose.AiagnoseLogLevel, Swift.String)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AiagnoseLogLevel",
+                            "printedName": "Aiagnose.AiagnoseLogLevel",
+                            "usr": "s:8Aiagnose0A8LogLevelO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8Aiagnose0A7OptionsV7sdkName0C7Version7release11environment0C10ImageNames14settingsSource15consentProvider016storageDirectoryD010staticTags0C7TagKeys16requiresSDKImage016compiledReporterE06loggerACSS_S3SSaySSGAA0a8SettingsK0_pAA0A7ConsentVyYbcSgSSSDyS2SGShySSGSbSSyAA0A8LogLevelO_SStYbcSgtcfc",
+            "mangledName": "$s8Aiagnose0A7OptionsV7sdkName0C7Version7release11environment0C10ImageNames14settingsSource15consentProvider016storageDirectoryD010staticTags0C7TagKeys16requiresSDKImage016compiledReporterE06loggerACSS_S3SSaySSGAA0a8SettingsK0_pAA0A7ConsentVyYbcSgSSSDyS2SGShySSGSbSSyAA0A8LogLevelO_SStYbcSgtcfc",
+            "moduleName": "Aiagnose",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8Aiagnose0A7OptionsV",
+        "mangledName": "$s8Aiagnose0A7OptionsV",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "AiagnoseCore",
+        "printedName": "AiagnoseCore",
+        "declKind": "Import",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Compression",
+        "printedName": "Compression",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Aiagnose"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AiagnoseVersion",
+        "printedName": "AiagnoseVersion",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "current",
+            "printedName": "current",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Aiagnose0A7VersionO7currentSSvpZ",
+            "mangledName": "$s8Aiagnose0A7VersionO7currentSSvpZ",
+            "moduleName": "Aiagnose",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Appier"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Aiagnose0A7VersionO7currentSSvgZ",
+                "mangledName": "$s8Aiagnose0A7VersionO7currentSSvgZ",
+                "moduleName": "Aiagnose",
+                "static": true,
+                "implicit": true,
+                "spi_group_names": [
+                  "Appier"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8Aiagnose0A7VersionO",
+        "mangledName": "$s8Aiagnose0A7VersionO",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "apcr_abi_version",
+        "printedName": "apcr_abi_version()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "UnsafePointer",
+            "printedName": "Swift.UnsafePointer<Swift.Int8>",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int8",
+                "printedName": "Swift.Int8",
+                "usr": "s:s4Int8V"
+              }
+            ],
+            "usr": "s:SP"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "c:(cm)apcr_abi_version",
+        "mangledName": "$s8Aiagnose16apcr_abi_versionSPys4Int8VGyF",
+        "moduleName": "Aiagnose",
+        "declAttributes": [
+          "AccessControl",
+          "CDecl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "Appier"
+        ],
+        "funcSelfKind": "NonMutating"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "StringLiteral",
+      "offset": 2252,
+      "length": 21,
+      "value": "\"com.appier.aiagnose\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "StringLiteral",
+      "offset": 2456,
+      "length": 26,
+      "value": "\"com.appier.aiagnose.send\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3221,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3301,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Dictionary",
+      "offset": 3436,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Dictionary",
+      "offset": 3622,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Dictionary",
+      "offset": 3668,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3757,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Array",
+      "offset": 3808,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3946,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Array",
+      "offset": 4085,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Dictionary",
+      "offset": 15056,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Dictionary",
+      "offset": 16627,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 30181,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "StringLiteral",
+      "offset": 30257,
+      "length": 30,
+      "value": "\"\/Aiagnose.framework\/Aiagnose\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "StringLiteral",
+      "offset": 38204,
+      "length": 7,
+      "value": "\"appex\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Array",
+      "offset": 41509,
+      "length": 71,
+      "value": "[\"appier.sdk\", \"appier.platform\", \"appier.linkage\", \"appier.mechanism\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
+      "kind": "Dictionary",
+      "offset": 42035,
+      "length": 55,
+      "value": "[(\"appier.platform\", \"ios\"), (\"appier.linkage\", \"dynamic\")]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashCore.swift",
+      "kind": "Dictionary",
+      "offset": 1738,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashCore.swift",
+      "kind": "Array",
+      "offset": 1783,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashCore.swift",
+      "kind": "Dictionary",
+      "offset": 1881,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashCore.swift",
+      "kind": "Array",
+      "offset": 1933,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "IntegerLiteral",
+      "offset": 884,
+      "length": 2,
+      "value": "-2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "StringLiteral",
+      "offset": 1112,
+      "length": 30,
+      "value": "\"\/Aiagnose.framework\/Aiagnose\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "StringLiteral",
+      "offset": 2537,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2569,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "Array",
+      "offset": 2887,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "Array",
+      "offset": 2916,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "Dictionary",
+      "offset": 2991,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "Dictionary",
+      "offset": 3025,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "Dictionary",
+      "offset": 3092,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "Dictionary",
+      "offset": 3127,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "Dictionary",
+      "offset": 3241,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "StringLiteral",
+      "offset": 3789,
+      "length": 8,
+      "value": "\"image:\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/CrashFile.swift",
+      "kind": "StringLiteral",
+      "offset": 4002,
+      "length": 10,
+      "value": "\"reporter\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 604,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 638,
+      "length": 3,
+      "value": "200"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 673,
+      "length": 3,
+      "value": "900"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 679,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 718,
+      "length": 3,
+      "value": "250"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11352,
+      "length": 2,
+      "value": "-2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 11357,
+      "length": 16,
+      "value": "\"__cxa_demangle\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11488,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11582,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/EventBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 14122,
+      "length": 44,
+      "value": "\"([a-z][a-z0-9+.-]*:\/\/[^\\s?#]*)\\?[^\\s#]*\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/HandledErrorLimiter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 258,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/HandledErrorLimiter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 298,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/HandledErrorLimiter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 329,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/HandledErrorLimiter.swift",
+      "kind": "Dictionary",
+      "offset": 385,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/HandledErrorLimiter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 425,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "FloatLiteral",
+      "offset": 2500,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2527,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2571,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "StringLiteral",
+      "offset": 2862,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2875,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7658,
+      "length": 4,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7745,
+      "length": 7,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7833,
+      "length": 5,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "StringLiteral",
+      "offset": 13896,
+      "length": 12,
+      "value": "\"production\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "Dictionary",
+      "offset": 14175,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Options.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14262,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "StringLiteral",
+      "offset": 164,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "Dictionary",
+      "offset": 384,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "StringLiteral",
+      "offset": 3785,
+      "length": 13,
+      "value": "\"sample_rate\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "StringLiteral",
+      "offset": 3828,
+      "length": 16,
+      "value": "\"cache_overflow\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "StringLiteral",
+      "offset": 3870,
+      "length": 12,
+      "value": "\"send_error\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "StringLiteral",
+      "offset": 3915,
+      "length": 20,
+      "value": "\"internal_sdk_error\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "StringLiteral",
+      "offset": 4050,
+      "length": 19,
+      "value": "\"ratelimit_backoff\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "Dictionary",
+      "offset": 4147,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/RateLimits.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4299,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sender.swift",
+      "kind": "FloatLiteral",
+      "offset": 1452,
+      "length": 3,
+      "value": "0.1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sender.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2567,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sender.swift",
+      "kind": "IntegerLiteral",
+      "offset": 14703,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sender.swift",
+      "kind": "IntegerLiteral",
+      "offset": 15689,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "Array",
+      "offset": 1799,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1951,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1980,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2021,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2025,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2030,
+      "length": 4,
+      "value": "3600"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4703,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Sessions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6877,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "Dictionary",
+      "offset": 255,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "StringLiteral",
+      "offset": 442,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "Dictionary",
+      "offset": 489,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 817,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 854,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 861,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 897,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 901,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 908,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 951,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 956,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 961,
+      "length": 4,
+      "value": "3600"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 995,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8140,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8366,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8370,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Storage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11349,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4446,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4450,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4531,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4535,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4556,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4562,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4567,
+      "length": 11,
+      "value": "0xEDB88320"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4591,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Transport.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4607,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "StringLiteral",
+      "offset": 923,
+      "length": 13,
+      "value": "\"0.0.1-dev.4\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "StringLiteral",
+      "offset": 1188,
+      "length": 13,
+      "value": "\"0.0.1-dev.4\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1859,
+      "length": 2,
+      "value": "-2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "StringLiteral",
+      "offset": 1864,
+      "length": 18,
+      "value": "\"apcr_abi_version\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1898,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2787,
+      "length": 2,
+      "value": "-2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "StringLiteral",
+      "offset": 2792,
+      "length": 20,
+      "value": "\"apcr_disable_image\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3858,
+      "length": 2,
+      "value": "-2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
+      "kind": "StringLiteral",
+      "offset": 3863,
+      "length": 18,
+      "value": "\"apcr_set_app_off\""
+    }
+  ]
+}
