@@ -1,32 +1,32 @@
 // swift-tools-version:5.7.1
 import PackageDescription
 
-// SPM distribution of AppierCrashReporter, the crash reporter shared by Appier's iOS SDKs.
+// SPM distribution of Aiagnose, the crash reporter shared by Appier's iOS SDKs.
 //
-// The precompiled binary ships as `AppierCrashReporter.xcframework` (a dynamic binaryTarget), so
+// The precompiled binary ships as `Aiagnose.xcframework` (a dynamic binaryTarget), so
 // a host app holds one copy however many Appier SDKs it installs. Hosts don't use it directly:
 // AppierAds and Aistra depend on this package with an exact version and import its
 // `@_spi(Appier)` API.
 let package = Package(
-    name: "AppierCrashReporter",
+    name: "Aiagnose",
     platforms: [.iOS(.v13)],
     products: [
         .library(
-            name: "AppierCrashReporter",
-            targets: ["AppierCrashReporterWrapper"]
+            name: "Aiagnose",
+            targets: ["AiagnoseWrapper"]
         )
     ],
     targets: [
         .binaryTarget(
-            name: "AppierCrashReporter",
-            path: "AppierCrashReporter.xcframework"
+            name: "Aiagnose",
+            path: "Aiagnose.xcframework"
         ),
         .target(
-            name: "AppierCrashReporterWrapper",
+            name: "AiagnoseWrapper",
             dependencies: [
-                .target(name: "AppierCrashReporter")
+                .target(name: "Aiagnose")
             ],
-            path: "Sources/AppierCrashReporterWrapper",
+            path: "Sources/AiagnoseWrapper",
             linkerSettings: [
                 .linkedFramework("Foundation"),
                 .linkedFramework("UIKit"),

@@ -1,41 +1,41 @@
-# Fastlane for the AppierCrashReporter binary-distribution repo (appier/crash-reporter-ios).
+# Fastlane for the Aiagnose binary-distribution repo (appier/aiagnose-ios).
 #
-# This repo holds the shipped AppierCrashReporter.xcframework plus the SPM manifest. It mirrors
+# This repo holds the shipped Aiagnose.xcframework plus the SPM manifest. It mirrors
 # appier/ads-aistra-ios. The build lives in the private source repo
-# (plaxieappier/appier-crash-reporter-ios); its release CI builds the signed xcframework and
-# calls `pr_crash_reporter_sdk` here. Merging that PR runs release_framework.yml (built-in token,
+# (plaxieappier/appier-aiagnose-ios); its release CI builds the signed xcframework and
+# calls `pr_aiagnose_sdk` here. Merging that PR runs release_framework.yml (built-in token,
 # no stored secrets).
 #
 # Lanes:
-#   pr_crash_reporter_sdk       # open the release PR (new xcframework + version)
+#   pr_aiagnose_sdk       # open the release PR (new xcframework + version)
 
 default_platform(:ios)
 
 platform :ios do
-  GITHUB_REPO = "appier/crash-reporter-ios".freeze
+  GITHUB_REPO = "appier/aiagnose-ios".freeze
 
   before_all do
     setup_circle_ci if ENV["CI"]
   end
 
-  desc "Open the release PR (commits the new AppierCrashReporter.xcframework + version). " \
+  desc "Open the release PR (commits the new Aiagnose.xcframework + version). " \
        "version: the full version (1.2.3 or 1.2.3-dev.1); without it the shipped binary's " \
        "Info.plist is read, which cannot carry the prerelease suffix."
-  lane :pr_crash_reporter_sdk do |options|
-    branch_name = options.fetch(:branch_name, "release_crash_reporter_sdk")
+  lane :pr_aiagnose_sdk do |options|
+    branch_name = options.fetch(:branch_name, "release_aiagnose_sdk")
     # Apple allows numbers only in the bundle version fields, so a build of 1.2.3-dev.1 reports
     # 1.2.3 in its Info.plist. CI passes the full version; reading the binary is the fallback,
     # where the tag would otherwise lose the suffix and take the plain release's tag.
     framework_version = options[:version].to_s.strip
     framework_version = get_framework_version if framework_version.empty?
 
-    # version_crash_reporter_sdk.json is the release tag's version source of truth.
-    File.write("../version_crash_reporter_sdk.json", { "version" => "v#{framework_version}" }.to_json)
+    # version_aiagnose_sdk.json is the release tag's version source of truth.
+    File.write("../version_aiagnose_sdk.json", { "version" => "v#{framework_version}" }.to_json)
 
     sh "git checkout -b #{branch_name}"
-    path = ["./AppierCrashReporter.xcframework/*", "./version_crash_reporter_sdk.json"]
+    path = ["./Aiagnose.xcframework/*", "./version_aiagnose_sdk.json"]
     git_add(path: path)
-    git_commit(path: path, message: "Release AppierCrashReporter #{framework_version}")
+    git_commit(path: path, message: "Release Aiagnose #{framework_version}")
     push_to_git_remote(force: true, local_branch: branch_name, remote_branch: branch_name)
 
     github_api(
@@ -43,14 +43,14 @@ platform :ios do
       api_token: ENV["GITHUB_TOKEN"],
       http_method: "POST",
       path: "/repos/#{GITHUB_REPO}/pulls",
-      body: { "head": branch_name, "base": "main", "title": "Release AppierCrashReporter v#{framework_version}" }
+      body: { "head": branch_name, "base": "main", "title": "Release Aiagnose v#{framework_version}" }
     )
   end
 
   # Reads the shipped framework's version from the binary, so the tag and version file
   # never drift from what was built.
   private_lane :get_framework_version do
-    plist_file = "../AppierCrashReporter.xcframework/ios-arm64/AppierCrashReporter.framework/Info.plist"
+    plist_file = "../Aiagnose.xcframework/ios-arm64/Aiagnose.framework/Info.plist"
     sh("/usr/libexec/PlistBuddy #{plist_file} -c 'Print :CFBundleShortVersionString'").strip
   end
 end

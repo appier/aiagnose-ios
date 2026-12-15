@@ -1,30 +1,30 @@
-# AppierCrashReporter iOS
+# Aiagnose iOS
 
-Binary distribution of **AppierCrashReporter**, the crash and handled-error reporter shared by
+Binary distribution of **Aiagnose**, the crash and handled-error reporter shared by
 Appier's iOS SDKs (AppierAds, Aistra). It ships as a signed, dynamic
-`AppierCrashReporter.xcframework`, so an app holds one copy however many Appier SDKs it installs.
+`Aiagnose.xcframework`, so an app holds one copy however many Appier SDKs it installs.
 
 **Apps don't integrate it directly.** It is installed as a dependency of the Appier SDKs, which
 pin the exact version they were built with. Its API is internal to those SDKs.
 
-This repo is generated from the private source repo `appier-crash-reporter-ios`; only the built
+This repo is generated from the private source repo `appier-aiagnose-ios`; only the built
 framework and SPM manifest live here. Releases are opened as PRs by the source repo's CI.
 
 ## Requirements
 
 - iOS 13.0+
 - A dynamic framework: SPM embeds it automatically. With manual integration, embed
-  `AppierCrashReporter.xcframework` (**Embed & Sign**) next to the Appier SDK frameworks, in the
+  `Aiagnose.xcframework` (**Embed & Sign**) next to the Appier SDK frameworks, in the
   version listed in the SDK's release notes.
 
 ## Installation
 
 Installed with the Appier SDKs:
 
-- **Swift Package Manager**: `https://github.com/appier/crash-reporter-ios.git`, resolved
+- **Swift Package Manager**: `https://github.com/appier/aiagnose-ios.git`, resolved
   through `ads-ios-sdk` and `ads-aistra-ios`.
-- **Direct download**: `AppierCrashReporterFramework.zip` from the
-  [releases](https://github.com/appier/crash-reporter-ios/releases).
+- **Direct download**: `AiagnoseFramework.zip` from the
+  [releases](https://github.com/appier/aiagnose-ios/releases).
 
 ## What it collects
 

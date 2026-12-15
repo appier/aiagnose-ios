@@ -1,6 +1,6 @@
 # Runs when a release PR is merged into main (head branch release-* / prerelease-*): cuts the
 # GitHub release, a plain semver tag <version> (e.g. 1.0.0) plus a zipped
-# AppierCrashReporter.xcframework asset. Plain semver so SPM resolves it; the direct download
+# Aiagnose.xcframework asset. Plain semver so SPM resolves it; the direct download
 # shares the tag. Mirrors appier/ads-aistra-ios.
 #
 # This repo stores NO secrets: the release uses the built-in GITHUB_TOKEN.
@@ -31,19 +31,19 @@ jobs:
         GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: |
         set -euo pipefail
-        version="$(jq -r '.version' version_crash_reporter_sdk.json | sed 's/^v//')"
+        version="$(jq -r '.version' version_aiagnose_sdk.json | sed 's/^v//')"
         tag="${version}"
-        zip -qr AppierCrashReporterFramework.zip AppierCrashReporter.xcframework
+        zip -qr AiagnoseFramework.zip Aiagnose.xcframework
         if gh release view "$tag" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
           echo "Release ${tag} exists — refreshing asset."
-          gh release upload "$tag" AppierCrashReporterFramework.zip --repo "${GITHUB_REPOSITORY}" --clobber
+          gh release upload "$tag" AiagnoseFramework.zip --repo "${GITHUB_REPOSITORY}" --clobber
         else
           # A development build (1.2.3-dev.1) is a GitHub prerelease, never the latest release.
           prerelease=()
           if [[ "$version" == *-* ]]; then prerelease=(--prerelease); fi
-          gh release create "$tag" AppierCrashReporterFramework.zip \
+          gh release create "$tag" AiagnoseFramework.zip \
             --repo "${GITHUB_REPOSITORY}" \
-            --title "AppierCrashReporter iOS ${version}" \
+            --title "Aiagnose iOS ${version}" \
             --notes "" \
             --target main \
             ${prerelease[@]+"${prerelease[@]}"}
