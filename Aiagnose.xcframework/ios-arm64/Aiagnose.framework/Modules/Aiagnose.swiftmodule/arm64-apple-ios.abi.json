@@ -3831,112 +3831,112 @@
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 3221,
+      "offset": 3325,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 3301,
+      "offset": 3405,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Dictionary",
-      "offset": 3436,
+      "offset": 3540,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Dictionary",
-      "offset": 3622,
+      "offset": 3726,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Dictionary",
-      "offset": 3668,
+      "offset": 3772,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 3757,
+      "offset": 3861,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Array",
-      "offset": 3808,
+      "offset": 3912,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 3946,
+      "offset": 4050,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Array",
-      "offset": 4085,
+      "offset": 4189,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Dictionary",
-      "offset": 15056,
+      "offset": 15240,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Dictionary",
-      "offset": 16627,
+      "offset": 16811,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 30181,
+      "offset": 30446,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "StringLiteral",
-      "offset": 30257,
+      "offset": 30522,
       "length": 30,
       "value": "\"\/Aiagnose.framework\/Aiagnose\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "StringLiteral",
-      "offset": 38204,
+      "offset": 38522,
       "length": 7,
       "value": "\"appex\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Array",
-      "offset": 41509,
+      "offset": 41827,
       "length": 71,
       "value": "[\"appier.sdk\", \"appier.platform\", \"appier.linkage\", \"appier.mechanism\"]"
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/AiagnoseClient.swift",
       "kind": "Dictionary",
-      "offset": 42035,
+      "offset": 42353,
       "length": 55,
       "value": "[(\"appier.platform\", \"ios\"), (\"appier.linkage\", \"dynamic\")]"
     },
@@ -4575,14 +4575,14 @@
       "kind": "StringLiteral",
       "offset": 923,
       "length": 13,
-      "value": "\"0.0.1-dev.4\""
+      "value": "\"0.0.1-dev.5\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",
       "kind": "StringLiteral",
       "offset": 1188,
       "length": 13,
-      "value": "\"0.0.1-dev.4\""
+      "value": "\"0.0.1-dev.5\""
     },
     {
       "filePath": "\/Users\/runner\/work\/appier-aiagnose-ios\/appier-aiagnose-ios\/Sources\/Aiagnose\/Version.swift",

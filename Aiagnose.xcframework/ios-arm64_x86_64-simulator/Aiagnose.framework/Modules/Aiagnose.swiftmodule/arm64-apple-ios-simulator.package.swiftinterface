@@ -67,7 +67,7 @@ import _SwiftConcurrencyShims
 @_spi(Appier) public enum AiagnoseVersion {
   @_spi(Appier) public static let current: Swift.String
   @_spi(Appier) @_alwaysEmitIntoClient public static var compiled: Swift.String {
-    @_spi(Appier) get { "0.0.1-dev.4" }
+    @_spi(Appier) get { "0.0.1-dev.5" }
   }
   @_spi(Appier) @_alwaysEmitIntoClient public static var isLoadedCompatible: Swift.Bool {
     @_spi(Appier) get {
