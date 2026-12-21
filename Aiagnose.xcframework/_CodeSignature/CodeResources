@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/Aiagnose.framework/Aiagnose</key>
 		<data>
-		uHFrWFoguD1F6AGLyf4K9hJk7rI=
+		iYFxC5SFpGZeyzHP+RrWG1gpAtU=
 		</data>
 		<key>ios-arm64/Aiagnose.framework/Info.plist</key>
 		<data>
@@ -14,15 +14,15 @@
 		</data>
 		<key>ios-arm64/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		JwGKh9uSCffNbB87hmJBjsnFbN4=
+		2PHTOFF7kqert9o1gvFGJWDRtIY=
 		</data>
 		<key>ios-arm64/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
 		<data>
-		3ibtz0EKeKvOLCtPVJ7BgFWbUNA=
+		Dj9UBbK99axiq5QwAQwCQ2V0r3w=
 		</data>
 		<key>ios-arm64/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		3ibtz0EKeKvOLCtPVJ7BgFWbUNA=
+		Dj9UBbK99axiq5QwAQwCQ2V0r3w=
 		</data>
 		<key>ios-arm64/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>ios-arm64/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/DWARF/Aiagnose</key>
 		<data>
-		XBbCeF8C/yXP48KT3lZtUUaHJnI=
+		Rmq6x2ALMSKLP+cWt1BLxonHzrM=
 		</data>
 		<key>ios-arm64/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/Relocations/aarch64/Aiagnose.yml</key>
 		<data>
-		Ba7VKg78VDl6W+pWPO/Q565tjfo=
+		B6iswGpkBpRcHy5mF2ah/Mi5a0I=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Aiagnose</key>
 		<data>
-		9s2jt6a9HqHlLn+5kLmt+h3qsJk=
+		YBkdQumOZBb0X1dKq7nFJw6X/BA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Info.plist</key>
 		<data>
@@ -58,15 +58,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		JwGKh9uSCffNbB87hmJBjsnFbN4=
+		2PHTOFF7kqert9o1gvFGJWDRtIY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		eg0m1zR+flgGNY7VqXKpPuzDOxg=
+		1uR8IjGTBrrUyiIPGbcwIKup4W8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		eg0m1zR+flgGNY7VqXKpPuzDOxg=
+		1uR8IjGTBrrUyiIPGbcwIKup4W8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -78,15 +78,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		JwGKh9uSCffNbB87hmJBjsnFbN4=
+		2PHTOFF7kqert9o1gvFGJWDRtIY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		HxvKgQ0OlEdZkkgZVD/X/wv6zPI=
+		FY5zgGswXSESvay325TTWKnQtAA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		HxvKgQ0OlEdZkkgZVD/X/wv6zPI=
+		FY5zgGswXSESvay325TTWKnQtAA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -110,15 +110,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/DWARF/Aiagnose</key>
 		<data>
-		omRM9UoQPiObRbajFiraDXHhj78=
+		eHSFGmifhvCkdBOpzR8UGvMKtsI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/Relocations/aarch64/Aiagnose.yml</key>
 		<data>
-		2jgTDhetopadPcsYUnC58rwsiF0=
+		Nim6PN6UT7CIDTfgDTsiBL2CTIk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/Relocations/x86_64/Aiagnose.yml</key>
 		<data>
-		j5QA4E9frHaLPFQ+ISNFGOB2smk=
+		cq5NrYCGLyAOh/KwUbbWl81w5YA=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -127,7 +127,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3tTWLJWSUbNgkko15hFRawBObQRrbSw95++qOOAOWXI=
+			XNR4p8OLcMGm8wKU3FYepFM4IWEusz92R/VEY5X+BV4=
 			</data>
 		</dict>
 		<key>ios-arm64/Aiagnose.framework/Info.plist</key>
@@ -141,21 +141,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rzr7BjtCWTbv+JFGOxYU5on9tqL/h/exEub3FFnwGTw=
+			mgVREbqj7vhcD1I4QEOohQZUJwndsy1G39Ot6C9CMvw=
 			</data>
 		</dict>
 		<key>ios-arm64/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9RpxJonzXjkGzFaritl3xnGEqCr4ZKVSZhjbQIutXv0=
+			b/RWzsUwcqJyyNaGCDqUxTTtK6ZLhHRW+L3Ch1htQiU=
 			</data>
 		</dict>
 		<key>ios-arm64/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9RpxJonzXjkGzFaritl3xnGEqCr4ZKVSZhjbQIutXv0=
+			b/RWzsUwcqJyyNaGCDqUxTTtK6ZLhHRW+L3Ch1htQiU=
 			</data>
 		</dict>
 		<key>ios-arm64/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -190,21 +190,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Np6NPByOVWHT8h3OMTLKxWvjBX7npUz/kPIKeI+1NAE=
+			3gR+0KbBqTiNKSLRoluceqvnaebMCUGVCoStDcTXMZU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/Relocations/aarch64/Aiagnose.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8EBurc3Nq0LRqNP94imbtaVp969jIIUJ2+AHEoaF5LE=
+			tQb/3xf0+1CmWCSVlMGV+iJaLsE0QlJTQ2o8yVkEOtw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Aiagnose</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zpuc2wAVNhgZwIXLfdNP9M3oXhI8GFa9s+N2UfKj5YQ=
+			xQJ32z+l8oVkJw4k8T8NvWj6bENQiYA8DACenrIXjmQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Info.plist</key>
@@ -218,21 +218,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rzr7BjtCWTbv+JFGOxYU5on9tqL/h/exEub3FFnwGTw=
+			mgVREbqj7vhcD1I4QEOohQZUJwndsy1G39Ot6C9CMvw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1Uo4AdV1Hm3Hkt9lLRpPBLs4W52UeBdY8sCJ491fJKk=
+			jA2Q1RgupDvrZleiXz+JisiAPNOKmK7IPFBfg2bCuIk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1Uo4AdV1Hm3Hkt9lLRpPBLs4W52UeBdY8sCJ491fJKk=
+			jA2Q1RgupDvrZleiXz+JisiAPNOKmK7IPFBfg2bCuIk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -253,21 +253,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rzr7BjtCWTbv+JFGOxYU5on9tqL/h/exEub3FFnwGTw=
+			mgVREbqj7vhcD1I4QEOohQZUJwndsy1G39Ot6C9CMvw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mqXw2fA/HoOc0iYdeipBRzPHUhoPTfsL8wORF5l1Mtk=
+			2KES3ScoWqiwOiz2tRQJH743vY6M8RnUfczjQWVlCT8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mqXw2fA/HoOc0iYdeipBRzPHUhoPTfsL8wORF5l1Mtk=
+			2KES3ScoWqiwOiz2tRQJH743vY6M8RnUfczjQWVlCT8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/Aiagnose.framework/Modules/Aiagnose.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -309,21 +309,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HiU2RaLSrndqEEpLSG2d/cu/T3gkdHI0jkEaUEH8JF0=
+			Eq1EMi/IZaMC06YWtY1ZbpM16IvhKuOv6pK/+q/IH5A=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/Relocations/aarch64/Aiagnose.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yZr/jKVZQLrC7zODT1QhnP/CQLG7GSUN9wBn5CzqzsM=
+			bV43r/nh1gXJgwVbL5ilXO0JoLLi48W1iPl8NnBlGuA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/Aiagnose.framework.dSYM/Contents/Resources/Relocations/x86_64/Aiagnose.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b/T1HM74YJtnSqeG/TRGi04fiHZrXhWt1N0UKDXwSxM=
+			TyTj/mPfax9Xk4jRklh7BP5/pOpoPg79PpPMHNObzP4=
 			</data>
 		</dict>
 	</dict>
